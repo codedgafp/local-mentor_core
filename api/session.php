@@ -755,17 +755,17 @@ class session_api {
 
             if (isset($coursewhenisformateur[$enrolcourse->courseid])) {
                 $enrolcourse->istrainer = true;
-                $enrolcourse->str_labels .= '<div class="session-tile-label">' . $str['istrainer'] . '</div>';
+                $enrolcourse->str_labels .= '<p class="session-tile-label">' . $str['istrainer'] . '</p>';
             }
 
             if (isset($coursewhenistuteur[$enrolcourse->courseid])) {
                 $enrolcourse->istutor = true;
-                $enrolcourse->str_labels .= '<div class="session-tile-label">' . $str['istutor'] . '</div>';
+                $enrolcourse->str_labels .= '<p class="session-tile-label">' . $str['istutor'] . '</p>';
             }
 
             if (isset($coursewhenisdesigner[$enrolcourse->courseid])) {
                 $enrolcourse->isdesigner = true;
-                $enrolcourse->str_labels .= '<div class="session-tile-label">' . $str['isdesigner'] . '</div>';
+                $enrolcourse->str_labels .= '<p class="session-tile-label">' . $str['isdesigner'] . '</p>';
             }
 
             if (
