@@ -1485,6 +1485,7 @@ class session_api {
             'participant',
             'tuteur',
             'formateur',
+            'concepteur',
         ];
 
         $courseroles = [];
